@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.idea/
+.DS_Store
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+Task_1_2.py
+Task_3.py
+TrainData.csv
+WeatherForecastInput.csv
+Assignment2_Zhengyu.pdf
